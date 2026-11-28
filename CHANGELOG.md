@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.4 — 2026-11-28
+
+- Uses far less memory: about 150 MB less while it waits in the tray. The exe is no longer compressed, so the
+  download is bigger (about 163 MB instead of 85 MB).
+
 ## 0.5.3 — 2026-11-07
 
 - Fixed the editor's Recent tray stopping after 300 captures: it now shows the whole library, the same as the
