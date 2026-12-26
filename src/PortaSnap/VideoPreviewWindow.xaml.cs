@@ -24,7 +24,7 @@ public partial class VideoPreviewWindow : Window
         _app = app;
         _path = path;
         InitializeComponent();
-        Title = $"{Path.GetFileName(path)} — PortaSnap";
+        Title = $"{Path.GetFileName(path)} — PortaSnap {App.Version}";
         _timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(200) };
         _timer.Tick += (_, _) => UpdateTime();
         Player.Source = new Uri(path);

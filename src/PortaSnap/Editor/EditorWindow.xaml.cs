@@ -244,8 +244,8 @@ public partial class EditorWindow : Window
     void UpdateTitle()
     {
         Title = _doc == null
-            ? "PortaSnap Editor"
-            : $"{(_doc.IsDirty ? "• " : "")}{_doc.Metadata.DisplayTitle} — {_doc.Width} × {_doc.Height} — PortaSnap Editor";
+            ? $"PortaSnap {App.Version} Editor"
+            : $"{(_doc.IsDirty ? "• " : "")}{_doc.Metadata.DisplayTitle} — {_doc.Width} × {_doc.Height} — PortaSnap {App.Version} Editor";
     }
 
     void UpdateUndo()

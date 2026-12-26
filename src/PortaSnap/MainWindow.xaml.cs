@@ -15,6 +15,8 @@ public partial class MainWindow : Window
     {
         _app = app;
         InitializeComponent();
+        Title = $"PortaSnap {App.Version}";
+        HeaderText.Text = Title;
         LoadOptions();
         SubtitleText.Text = PortablePaths.IsFallback
             ? "Data: " + PortablePaths.DataDir

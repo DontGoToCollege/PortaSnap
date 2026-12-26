@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.5 — 2026-12-26
+
+- The window titles and the capture panel now show the version number.
+
 ## 0.5.4 — 2026-11-28
 
 - Uses far less memory: about 150 MB less while it waits in the tray. The exe is no longer compressed, so the

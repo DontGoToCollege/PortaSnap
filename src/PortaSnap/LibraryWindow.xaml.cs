@@ -23,6 +23,7 @@ public partial class LibraryWindow : Window
     {
         _app = app;
         InitializeComponent();
+        Title = $"PortaSnap {App.Version} Library";
         _app.Library.Changed += OnLibraryChanged;
         Closed += (_, _) => _app.Library.Changed -= OnLibraryChanged;
         Refresh();
